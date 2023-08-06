@@ -95,3 +95,4 @@ Meeting any of these conditions results in a player loss:
     * Traveling Salesperson: Pay 5 coins to the community fund. Search your deck for any card of your choosing and move it to your hand. Then, shuffle your deck.
     * Mini Composter: Discard 2 cards from your hand and draw 2 cards from your deck.
     * Industrial Composter: Discard your hand and draw 7 cards.
+    * Plough: When played, this card permanently adds a Crop space to your Field. If you Field already has 8 Crop spaces, this card does nothing when played.
