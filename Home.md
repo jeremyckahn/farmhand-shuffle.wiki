@@ -96,3 +96,23 @@ Meeting any of these conditions results in a player loss:
     * Mini Composter: Discard 2 cards from your hand and draw 2 cards from your deck.
     * Industrial Composter: Discard your hand and draw 7 cards.
     * Plough: When played, this card permanently adds a Crop space to your Field. If you Field already has 8 Crop spaces, this card does nothing when played.
+
+### Wireframes
+
+Table wireframe courtesy of [Rampage on Discord](https://discord.com/channels/714539345050075176/1137139587081318400/1139592569748209878):
+
+![Table wireframe](https://user-images.githubusercontent.com/366330/260250432-c95510c3-3987-4752-bc1d-618046a4b32d.png)
+
+> Grey- plantation area
+>
+> Dark blue- turn number and phase of the turn
+>
+> Yellow and stars- that maybe thing
+>
+> Green- on going event/season
+>
+> Light blue- on field buffs like scarecrow or boosts
+>
+> Red- deck
+>
+> Orange- discarded/used/destroyed card pile (graveyard?)
