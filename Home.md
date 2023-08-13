@@ -83,6 +83,14 @@ Meeting any of these conditions results in a player loss:
     * Crows: Choose one of opponent's played Crop cards and move it to their discard pile along with any attached Water cards.
     * Bandit: Take 5 of your opponent's coins.
 
+#### Season card mechanics
+
+Season cards are a subset of Event cards. Season cards remain on the table until another Season cards is played by either player. Examples:
+
+* Summer: Summer crops take two turns less to mature. When this card is played, destroy up to two crops in the opponent's Field. Doesn't apply to crops which are already matured.
+* Spring: Spring crops take two turns less to mature. When this card is played, destroy up to three crops in the opponent's Field and allow the player to draw a card. Doesn't apply to crops which are already matured.
+* Winter: Winter crops take two turns less to mature. When this card is played, remove and discard one Water card from each of the opponent's crops.
+
 ### Tool card mechanics
 
 * Can be played from a player's hand an unlimited amount of times per turn.
