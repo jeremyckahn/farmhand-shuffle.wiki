@@ -51,7 +51,7 @@ Meeting any of these conditions results in a player loss:
 ### Anatomy of a turn
 
 1. Turn begins
-    * Player pays 5 coins to the community fund intaxes.
+    * Player pays 5 coins to the community fund in taxes.
     * Player draw the topmost card from their deck.
     * A crop is randomly chosen to sell for double during the player's turn.
     * A different crop is randomly chosen to sell for half during the player's turn.
