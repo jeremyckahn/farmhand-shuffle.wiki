@@ -104,6 +104,8 @@ Season cards are a subset of Event cards. Season cards remain on the table until
     * Mini Composter: Discard 2 cards from your hand and draw 2 cards from your deck.
     * Industrial Composter: Discard your hand and draw 7 cards.
     * Plough: When played, this card permanently adds a Crop space to your Field. If you Field already has 8 Crop spaces, this card does nothing when played.
+    * Weed: Place this card in an open plot in your opponent's Field. While present, no seeds may be planted in this Weed's place. When your opponent plays a card that removes this Weed, move it to your discard pile.
+    * Scythe: Remove a Weed from your Field.
 
 ### Wireframes
 
