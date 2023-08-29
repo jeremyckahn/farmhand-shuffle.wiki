@@ -73,6 +73,8 @@ Meeting any of these conditions results in a player loss:
 * Each crop requires some number of water cards (specified on each card) to mature.
 * Once the crop is mature, it can be sold to the community.
     * When sold, the card is moved to the player's discard pile.
+    * Funds can only be paid from the Community Fund if they are available. If not, the player loses that portion of the payment.
+    * For every crop sold after the first crop in a given turn, a bonus multiplier of two coins is paid from the Community Fund to the player (if available).
 
 ### Event card mechanics
 
