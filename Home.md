@@ -98,7 +98,8 @@ Season cards are a subset of Event cards. Season cards remain on the table until
 * Can be played from a player's hand an unlimited amount of times per turn.
 * Some tool cards can be played from a player's hand during the opponent's turn (this would be specified on the card).
 * Has some sort of effect on the player who played the card, defined per card. Examples:
-    * Shovel: Draw two cards from the deck.
+    * Shovel: Draw two cards from the deck. The player skips drawing a card on their next turn.
+    * Sprinkler: Is planted in place of a crop in the field. The crops adjacent to it are automatically watered at the start of every turn while it is planted. Sprinkler can be removed at any point during this or any of this player's turns.
     * Scarecrow: You can choose to play this card when the opponent plays a Crows card. When this card is played, the effects of the Crows card is negated and the card is discarded. Then, discard this Scarecrow.
     * Fertilizer: Choose one of the seeds in your field. That seed is now immediately matured into its crop.
     * Rainbow Fertilizer: This card can only be played when you also have two Fertilizers in your hand. When played, place this card in your Field and discard the Fertilizers from your hand. All seeds in your Field are now immediately matured into their respective crops.
